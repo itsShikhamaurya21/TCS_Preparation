@@ -14,7 +14,7 @@ public class Question6 {
       }
     }
     return diff;
-  }
+  }cd
 
   public static void main(String args[]) {
     Scanner sc = new Scanner(System.in);
